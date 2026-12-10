@@ -1,4 +1,4 @@
-Run instructions: Paste in C# code, compile, run it
+Run instructions: Paste in C# code, compile, run it with the command dotnet-script file path
 
 Question it answers: How to split up money between multiple people without losing any money.
 
